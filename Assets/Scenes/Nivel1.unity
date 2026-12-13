@@ -367,6 +367,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sphere
       objectReference: {fileID: 0}
+    - target: {fileID: 6165274931916496175, guid: f00060e8400a4324eb1b98c770a28d75, type: 3}
+      propertyPath: m_TagString
+      value: Bola
+      objectReference: {fileID: 0}
     - target: {fileID: 6292971192176174596, guid: f00060e8400a4324eb1b98c770a28d75, type: 3}
       propertyPath: m_RootOrder
       value: 1
@@ -504,7 +508,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2483674758202673247, guid: 5bba78c4f9790c9469e68f6c6fe57052, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3
+      value: -13
       objectReference: {fileID: 0}
     - target: {fileID: 2483674758202673247, guid: 5bba78c4f9790c9469e68f6c6fe57052, type: 3}
       propertyPath: m_LocalPosition.z
